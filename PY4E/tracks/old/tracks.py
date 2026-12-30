@@ -31,7 +31,7 @@ CREATE TABLE Track (
 ''')
 
 
-fname = input('d:/VSPROJECT/PY4E/tracks/tracks.csv')
+fname = input('d:/VSPROJECT/tanulas/PY4E/tracks/tracks.csv')
 if ( len(fname) < 1 ) : fname = 'Library.xml'
 
 # <key>Track ID</key><integer>369</integer>
